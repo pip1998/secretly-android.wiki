@@ -12,9 +12,9 @@ Choose one in contacts to create a new or open an existed conversation.
 ### 3.Edit Message
 Edit a message, may be text, audio, picture, document or other attachment
 ### 4.Send Message
-Before sending, you message will be encrypted to an digital envelop. By showing user a list of available apps, user himself decide use which IM to the digital envelop.
+Before sending, you message will be encrypted to an digital envelope. By showing user a list of available apps, user himself decide use which IM to the digital envelope.
 ## How to Receive
 ### 1.Receive Message
 Receive encrypted message in other apps.
-### 2.Open envelop
-When receive message in other apps, if it is an digital envelop open it with **secretly**. **secretly** will decrypt it and show plain content in the conversation.
+### 2.Open envelope
+When receive message in other apps, if it is an digital envelope open it with **secretly**. **secretly** will decrypt it and show plain content in the conversation.
